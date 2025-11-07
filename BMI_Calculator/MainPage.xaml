@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BMI_Calculator.MainPage"
+             Title="BMI Calculator">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Label Text="BMI Calculator"
+                   FontSize="24"
+                   HorizontalOptions="Center"
+                   FontAttributes="Bold" />
+
+            <Frame CornerRadius="12" HasShadow="True" Padding="12">
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="Weight (kg)" />
+                    <Entry x:Name="WeightEntry" Placeholder="e.g. 70" Keyboard="Numeric" />
+
+                    <Label Text="Height (cm)" />
+                    <Entry x:Name="HeightEntry" Placeholder="e.g. 175" Keyboard="Numeric" />
+
+                    <Button Text="Calculate BMI"
+                            x:Name="CalculateButton"
+                            Clicked="OnCalculateClicked" />
+
+                    <Label x:Name="ResultLabel"
+                           Text=""
+                           FontAttributes="Bold"
+                           FontSize="18"
+                           HorizontalOptions="Center" />
+
+                    <Label x:Name="CategoryLabel"
+                           Text=""
+                           FontSize="16"
+                           HorizontalOptions="Center" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
